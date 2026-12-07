@@ -1,3 +1,3 @@
 # GX Launcher Pro
 
-A pro version of GX-Launcher
+A pro version of GX-Launcher!
